@@ -5,15 +5,15 @@ A curated directory of software products built and run by independent makers and
 ## 📑 Table of Contents
 
 - [AI Tools (32)](#ai-tools)
-- [Analytics (24)](#analytics)
-- [Communication (16)](#communication)
-- [Design & Media (33)](#design--media)
-- [Developer Tools (63)](#developer-tools)
-- [Education (21)](#education)
+- [Analytics (25)](#analytics)
+- [Communication (17)](#communication)
+- [Design & Media (35)](#design--media)
+- [Developer Tools (64)](#developer-tools)
+- [Education (22)](#education)
 - [Finance & Business (31)](#finance--business)
 - [Marketing & SEO (46)](#marketing--seo)
-- [Other Software (33)](#other-software)
-- [Productivity (69)](#productivity)
+- [Other Software (39)](#other-software)
+- [Productivity (71)](#productivity)
 - [Writing & Content (20)](#writing--content)
 
 
@@ -78,6 +78,7 @@ A curated directory of software products built and run by independent makers and
 - [Tinylytics](https://tinylytics.app/) - Small web analytics service for personal sites and indie projects. ([Read more](/details/tinylytics.md)) `Freemium` `Privacy` `Web Analytics`
 - [Umami](https://umami.is/) - Open-source, privacy-focused web analytics that can be hosted yourself. ([Read more](/details/umami.md)) `Open Source` `Self-Hosted` `Freemium` `Privacy`
 - [updown.io](https://updown.io/) - Website uptime monitoring that checks from several regions and alerts you on downtime. ([Read more](/details/updown-io.md)) `Monitoring`
+- [XPilot](https://xpilot.one/en/) - Seven rankings of trending X (Twitter) posts and creators on the web, with a Chrome extension for drafting and scheduling. ([Read more](/details/xpilot.md)) `Social Media` `Scheduling` `Web App` `Freemium`
 
 ## Communication
 
@@ -97,6 +98,7 @@ A curated directory of software products built and run by independent makers and
 - [Pipp](https://pipp.so/) - Shared inbox for small support teams with built-in AI. ([Read more](/details/pipp.md)) `Freemium` `AI-Powered` `Support`
 - [Plunk](https://www.useplunk.com/) - Open-source email platform for transactional and marketing messages. ([Read more](/details/plunk.md)) `Open Source` `Freemium`
 - [SealReply](https://www.sealreply.com/) - Live chat for small website teams with encrypted chat history. ([Read more](/details/sealreply.md)) `Freemium`
+- [VelvetSeal](https://seal.deepfundai.com/) - Browser tool for wax-sealed digital letters with a countdown to a chosen date and printable QR postcards. ([Read more](/details/velvetseal.md)) `Privacy` `Web App`
 
 ## Design & Media
 
@@ -107,6 +109,7 @@ A curated directory of software products built and run by independent makers and
 - [Coolors](https://coolors.co/) - Colour palette generator for designers. ([Read more](/details/coolors.md)) `Freemium` `Web App`
 - [CueLens](https://cuelens.pages.dev/) - Floating teleprompter for iPhone that shows a script over other camera and meeting apps, scrolls with the speaker's voice and burns captions into 4K recordings. ([Read more](/details/cuelens.md)) `Freemium` `Apple Devices`
 - [FaceScreen](https://facescreen.app/) - Mac app that shows your webcam as an overlay on screen. ([Read more](/details/facescreen.md)) `Mac App`
+- [FrameFerret](https://frameferret.acgao.com/) - Mac app that imports photos and videos from compatible Sony cameras over Wi-Fi. ([Read more](/details/frameferret.md)) `Mac App` `Desktop App`
 - [Gifski](https://gif.ski/) - Converts video to high-quality GIF animations on Mac. ([Read more](/details/gifski.md)) `Open Source`
 - [Haikei](https://haikei.app/) - Generator for SVG backgrounds and shapes for web designs. ([Read more](/details/haikei.md)) `Web App`
 - [Halide](https://halide.cam/) - iPhone camera app with manual controls and RAW capture. ([Read more](/details/halide.md))
@@ -131,6 +134,7 @@ A curated directory of software products built and run by independent makers and
 - [Shortshort](https://www.shortshort.io/) - Turns long videos into vertical short clips with captions. ([Read more](/details/shortshort.md)) `Freemium`
 - [Shotcut](https://www.shotcut.org/) - Open-source cross-platform video editor. ([Read more](/details/shotcut.md)) `Open Source`
 - [Shots](https://shots.so/) - Web app that builds styled mockups from screenshots. ([Read more](/details/shots.md)) `Screenshots`
+- [ShowShark Studio](https://showshark.app/studio/) - Mac media server that streams production footage such as BRAW, R3D, ProRes and MXF to Apple devices. ([Read more](/details/showshark-studio.md)) `Mac App` `Apple Devices`
 - [TinyPNG](https://tinypng.com/) - Web service for compressing PNG, JPEG and WebP images. ([Read more](/details/tinypng.md)) `Freemium` `Web App`
 - [Vidmoat](https://vidmoat.com/) - Agentic AI video editor: describe the video and its agent edits your footage on a real, editable timeline. ([Read more](/details/vidmoat.md)) `AI-Powered` `Freemium` `Web App`
 
@@ -143,6 +147,7 @@ A curated directory of software products built and run by independent makers and
 - [Bricks](https://bricksbuilder.io/) - Visual site builder theme for WordPress. ([Read more](/details/bricks.md)) `Freemium` `WordPress`
 - [Bruno](https://www.usebruno.com/) - API client that stores collections as plain files so they can be versioned in Git. ([Read more](/details/bruno.md)) `Open Source` `Freemium`
 - [Bugsink](https://www.bugsink.com/) - Self-hostable error tracker that accepts events from Sentry SDKs. ([Read more](/details/bugsink.md)) `Self-Hosted` `Freemium` `Error Tracking`
+- [ByteByson](https://bytebyson.acgao.com/) - Mac app for SFTP and FTPS transfers that queues files and resumes them after a dropped connection. ([Read more](/details/bytebyson.md)) `Mac App` `Desktop App`
 - [Caddy](https://caddyserver.com/) - Web server that obtains and renews HTTPS certificates automatically. ([Read more](/details/caddy.md)) `Open Source`
 - [CapRover](https://caprover.com/) - Self-hosted deployment platform built on Docker and Nginx with a web interface. ([Read more](/details/caprover.md)) `Open Source` `Self-Hosted`
 - [Carbon](https://carbon.now.sh/) - Web app for turning source code into shareable images. ([Read more](/details/carbon.md)) `Open Source` `Web App`
@@ -214,6 +219,7 @@ A curated directory of software products built and run by independent makers and
 - [Keybr](https://www.keybr.com/) - Typing practice site that adapts lessons to your weak keys. ([Read more](/details/keybr.md)) `Open Source`
 - [Language Reactor](https://www.languagereactor.com/) - Browser extension for learning languages from YouTube and Netflix subtitles. ([Read more](/details/language-reactor.md))
 - [Laracasts](https://laracasts.com/) - Video tutorials on PHP, Laravel and web development. ([Read more](/details/laracasts.md))
+- [MahjongCard.org](https://mahjongcard.org/) - Interactive American mahjong learning site with card-line drills and play against the computer. ([Read more](/details/mahjongcard-org.md)) `Web App`
 - [Mochi](https://mochi.cards/) - Spaced-repetition flashcard app that uses Markdown cards. ([Read more](/details/mochi.md)) `Freemium`
 - [Monkeytype](https://monkeytype.com/) - Minimalist typing test with many customisation options. ([Read more](/details/monkeytype.md)) `Open Source`
 - [NOVIP](https://novip.site/) - Free toolbox of about 100 browser tools for university students, for PDFs, ID photos, images, spreadsheets, grade calculations and thesis formatting, with no sign-up and files processed in the browser where possible. ([Read more](/details/novip.md)) `Open Source` `Privacy` `Web App`
@@ -315,16 +321,21 @@ A curated directory of software products built and run by independent makers and
 - [Cachecool](https://cache.cool/) - Website builder for small businesses with templates and custom domains. ([Read more](/details/cachecool.md)) `Freemium`
 - [Carrd](https://carrd.com/) - Builder for simple one-page sites with a free tier. ([Read more](/details/carrd.md))
 - [ComplyOnSite](https://complyonsite.com/) - Health, safety and environmental compliance software for UK construction contractors. ([Read more](/details/complyonsite.md)) `Freemium`
+- [CoreView](https://coreview.acgao.com/) - IP camera viewer for Mac, iPhone, iPad, Apple TV and Vision Pro, with ONVIF, RTSP and UniFi Protect support. ([Read more](/details/coreview.md)) `Mac App` `Apple Devices`
 - [Cryptomator](https://cryptomator.org/) - Open-source client-side encryption for files stored in cloud services. ([Read more](/details/cryptomator.md)) `Open Source` `Freemium`
+- [Died Here: Troll Game](https://diedhere-ak6.pages.dev/) - Trap-filled platform game for iPhone and iPad with 120 levels and a party mode for 2 to 8 players. ([Read more](/details/died-here.md)) `Apple Devices`
 - [Hevy](https://www.hevyapp.com/) - Workout logging app with routines and social sharing. ([Read more](/details/hevy.md))
 - [Kavita](https://www.kavitareader.com/) - Self-hosted server for reading comics, manga and books. ([Read more](/details/kavita.md)) `Open Source` `Self-Hosted`
 - [KeePassXC](https://keepassxc.org/) - Open-source password manager that stores vaults locally. ([Read more](/details/keepassxc.md))
+- [Kinlumis](https://kinlumis.com/) - Live camera access for families of pet care, childcare and church nursery locations, in public beta. ([Read more](/details/kinlumis.md)) `Apple Devices` `Web App`
+- [Lappr](https://lappr.app/) - iPhone and iPad app that counts swimming laps with the front camera from the pool deck. ([Read more](/details/lappr.md)) `Freemium` `Apple Devices`
 - [Listen Notes](https://www.listennotes.com/) - Podcast search engine with an API. ([Read more](/details/listen-notes.md)) `Podcasts`
 - [LoadExport](https://loadexport.com/) - Road freight exchange for Europe, Türkiye, the South Caucasus and Central Asia. A shipper posts a load, compares offers from carriers by price, truck, licence and insurance dates, and follows the trip on a live map. In a trial period: registration by invite code, 0% platform fee. ([Read more](/details/loadexport.md)) `Web App`
 - [Marginalia Search](https://marginalia-search.com/) - Independent search engine that favours small, non-commercial sites. ([Read more](/details/marginalia-search.md)) `Open Source`
 - [Mealie](https://mealie.io/) - Self-hosted recipe manager and meal planner. ([Read more](/details/mealie.md)) `Open Source` `Self-Hosted`
 - [Mira](https://miraforall.com/) - Private migraine and headache tracker for iPhone and iPad. ([Read more](/details/mira.md))
 - [Navidrome](https://www.navidrome.org/) - Self-hosted music streaming server compatible with Subsonic clients. ([Read more](/details/navidrome.md)) `Open Source` `Self-Hosted`
+- [NetVerus](https://netverus.com/) - Network scanner for iPhone, iPad and Mac that maps local devices and compares visits, in public beta. ([Read more](/details/netverus.md)) `Apple Devices` `Mac App`
 - [Newtkit](https://newtkit.com/) - 454 free online tools for text, math, images, audio, device tests and developers, with no sign-up. ([Read more](/details/newtkit.md)) `Web App` `Privacy`
 - [Nomads](https://nomads.com/) - Community and city database for remote workers who travel. ([Read more](/details/nomads.md))
 - [Overcast](https://overcast.fm/) - Podcast player for iPhone with audio effects like Smart Speed. ([Read more](/details/overcast.md)) `Podcasts`
@@ -335,6 +346,7 @@ A curated directory of software products built and run by independent makers and
 - [Podpage](https://podpage.com/) - Builds websites for podcasts from their RSS feeds. ([Read more](/details/podpage.md)) `Podcasts`
 - [RAW Strength Training](https://getraw.fit/) - Strength-training log for iPhone and Android with free logging. ([Read more](/details/raw-strength-training.md))
 - [Remote OK](https://remoteok.com/) - Job board for remote positions. ([Read more](/details/remote-ok.md))
+- [Smokable](https://smokable.app/) - Barbecue planner and temperature recorder for Apple devices and the web, with support for Wi-Fi grills. ([Read more](/details/smokable.md)) `Apple Devices` `Web App`
 - [Stopover](https://flystopover.com/) - Multi-city trip planner that prices different city orders. ([Read more](/details/stopover.md)) `Freemium`
 - [Strong](https://www.strong.app/) - Workout tracker for logging lifts and viewing progress. ([Read more](/details/strong.md)) `Freemium`
 - [Super](https://super.so/) - Builds websites from Notion pages. ([Read more](/details/super.md)) `Freemium`
@@ -383,12 +395,14 @@ A curated directory of software products built and run by independent makers and
 - [minulo](https://minulo.app/en/) - App for iPhone, Android and Mac that hides Instagram Reels, YouTube Shorts and other short-video feeds while messages, search and regular videos keep working. ([Read more](/details/minulo.md)) `Freemium` `Apple Devices` `Social Media`
 - [Moom](https://manytricks.com/moom/) - Mac utility for moving and zooming windows into saved layouts. ([Read more](/details/moom.md)) `Mac App`
 - [MPPView](https://mppview.com/) - Browser viewer for Microsoft Project .mpp and Primavera .xer files with a Gantt chart, task grid and critical path, for people who receive schedules but do not own Project. Works on Mac. ([Read more](/details/mppview.md)) `Web App` `Freemium`
+- [My OpenKit](https://inspirationlab.pengyifan-kiko.chatgpt.site/openkit) - iPhone and iPad app that extracts single files from ZIP, RAR and 7z archives, with a free ZIP viewer in the browser. ([Read more](/details/my-openkit.md)) `Apple Devices` `Privacy`
 - [NetNewsWire](https://netnewswire.com/) - Free, open-source RSS reader for Mac and iOS. ([Read more](/details/netnewswire.md)) `Open Source` `RSS`
 - [NewsBlur](https://www.newsblur.com/) - Open-source RSS reader that can train filters from stories you like. ([Read more](/details/newsblur.md)) `Open Source` `Freemium` `RSS`
 - [Numi](https://numi.app/) - Text-based calculator that handles units, currencies and variables. ([Read more](/details/numi.md)) `Mac App`
 - [Obsidian](https://obsidian.md/) - Note-taking app that stores notes as local Markdown files and links them into a graph. ([Read more](/details/obsidian.md))
 - [Pinboard](https://pinboard.in/) - Paid bookmarking service with optional page archiving. ([Read more](/details/pinboard.md))
 - [PopClip](https://www.popclip.app/) - Mac app that shows a small action bar whenever you select text. ([Read more](/details/popclip.md)) `Mac App`
+- [PurposeGate](https://purposegate.com/) - iPhone app that puts a short pause and a question in front of the apps you choose, during the hours you choose. ([Read more](/details/purposegate.md)) `Freemium` `Apple Devices`
 - [Raindrop.io](https://raindrop.io/) - Bookmark manager with collections, tags and apps for many platforms. ([Read more](/details/raindrop-io.md)) `Freemium`
 - [Readwise](https://readwise.io/) - Collects highlights from books and articles and resurfaces them for review. ([Read more](/details/readwise.md)) `Freemium`
 - [Rectangle](https://rectangleapp.com/) - Mac window manager that moves and resizes windows with keyboard shortcuts. ([Read more](/details/rectangle.md)) `Open Source` `Mac App`
