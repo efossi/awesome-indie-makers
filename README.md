@@ -12,7 +12,7 @@ A curated directory of software products built and run by independent makers and
 - [Education (22)](#education)
 - [Finance & Business (31)](#finance--business)
 - [Marketing & SEO (46)](#marketing--seo)
-- [Other Software (39)](#other-software)
+- [Other Software (40)](#other-software)
 - [Productivity (71)](#productivity)
 - [Writing & Content (20)](#writing--content)
 
@@ -353,6 +353,7 @@ A curated directory of software products built and run by independent makers and
 - [Syncthing](https://syncthing.net/) - Open-source continuous file synchronisation between your own devices. ([Read more](/details/syncthing.md)) `Open Source`
 - [Tandoor Recipes](https://tandoor.dev/) - Self-hosted recipe manager with meal plans and shopping lists. ([Read more](/details/tandoor-recipes.md)) `Open Source` `Self-Hosted`
 - [Transistor](https://transistor.fm/) - Podcast hosting platform for publishers and businesses. ([Read more](/details/transistor.md)) `Podcasts`
+- [TrueVial](https://truevial.pages.dev/) - iPhone measuring app with a bubble level, picture frame guides, compass and screen ruler for free, plus paid tools such as a camera laser level, plumb line, angle finder and metal detector. Works on the device, without an account or ads. ([Read more](/details/truevial.md)) `Apple Devices` `Freemium`
 - [VixBid](https://vixbid.com/en/) - Request-for-quote marketplace for services and B2B supply. A customer describes a job once and up to three companies whose documents were checked open the request and send quotes, compared side by side. Free for customers; first market is Baku. ([Read more](/details/vixbid.md)) `Web App`
 
 ## Productivity
