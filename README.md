@@ -229,6 +229,7 @@ A curated directory of software products built and run by independent makers and
 - [Starlantern Printables](https://printables.deepfundai.com/) - 101 printable 300 DPI watercolor picture books for ages 3-8 (US Letter and A4) with two free complete sample PDFs, interactive flipbook previews, and one-time bundles. ([Read more](/details/starlantern-printables.md)) `Freemium` `Web App`
 - [Total TypeScript](https://www.totaltypescript.com/) - Training courses and tutorials on TypeScript. ([Read more](/details/total-typescript.md))
 - [WaniKani](https://www.wanikani.com/) - Spaced-repetition service for learning Japanese kanji and vocabulary. ([Read more](/details/wanikani.md))
+- [Favola](https://favo.la) - Personalised bilingual storybooks for children, written and illustrated around the child's name in one or two of twelve languages, with pinyin or furigana where the script needs it; available digital, hardcover and with a matching colouring book. ([Read more](/details/favola.md)) `Web App`
 
 ## Finance & Business
 
